@@ -29,6 +29,210 @@
     </script>
 
     <style>
+    /* ===== Home introduction ===== */
+    #home {
+        padding-top: 64px;
+        padding-bottom: 48px;
+    }
+
+    #home .about-me {
+        max-width: 260px;
+    }
+
+    #home .social-icons {
+        inset: 0;
+        pointer-events: none;
+    }
+
+    #home .social-icons a {
+        position: absolute;
+        margin: 0;
+        --tw-translate-x: -50%;
+        --tw-translate-y: -50%;
+        width: 38px;
+        height: 38px;
+        border: 2px solid #ff9301;
+        border-radius: 50%;
+        box-shadow: 0 2px 8px rgb(24 25 29 / 12%);
+        background-color: #fff;
+        color: #18191d;
+        font-size: 24px;
+        pointer-events: auto;
+    }
+
+    #home .social-icons a:nth-child(1) {
+        left: 15%;
+        top: 85%;
+    }
+
+    #home .social-icons a:nth-child(2) {
+        left: 38%;
+        top: 98.5%;
+    }
+
+    #home .social-icons a:nth-child(3) {
+        left: 62%;
+        top: 98.5%;
+    }
+
+    #home .social-icons a:nth-child(4) {
+        left: 85%;
+        top: 85%;
+    }
+
+    #home .social-icons a img {
+        display: block;
+        max-height: 24px;
+        object-fit: contain;
+    }
+
+    #home .social-icons a:hover {
+        border-color: #ff9301;
+    }
+
+    #home .social-icons .facebook-link {
+        color: #1877f2;
+    }
+
+    #home .about-text p {
+        margin-bottom: 12px;
+    }
+
+    #home .home-focus {
+        margin-top: 20px;
+    }
+
+    #home .home-focus h2 {
+        margin: 0 0 12px;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    #home .focus-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #home .focus-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        background: #fff;
+        transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    #home .focus-card:hover {
+        border-color: #ff9301;
+        box-shadow: 0 4px 16px rgb(24 25 29 / 6%);
+    }
+
+    #home .focus-icon {
+        display: inline-flex;
+        flex: 0 0 36px;
+        align-items: center;
+        justify-content: center;
+        height: 36px;
+        border-radius: 10px;
+        background: #fff3e0;
+        color: #c76b00;
+        font-size: 18px;
+    }
+
+    #home .focus-card:nth-child(2) .focus-icon {
+        background: #eef2ff;
+        color: #6366f1;
+    }
+
+    #home .focus-card:nth-child(3) .focus-icon {
+        background: #e6f6f3;
+        color: #0d9488;
+    }
+
+    #home .focus-card:nth-child(4) .focus-icon {
+        background: #fceef5;
+        color: #db2777;
+    }
+
+    #home .focus-card h3 {
+        margin: 0 0 5px;
+        color: #18191d;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+
+    #home .focus-card p {
+        margin: 0;
+        color: #64748b;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+
+    .dark #home .focus-card {
+        background: #24252b;
+        border-color: #363740;
+    }
+
+    .dark #home .focus-card:hover {
+        border-color: #ff9301;
+    }
+
+    .dark #home .focus-card h3 {
+        color: #fff;
+    }
+
+    .dark #home .focus-card p {
+        color: #a8b0bf;
+    }
+
+    @media (max-width: 479px) {
+        #home .focus-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        #home .focus-card {
+            transition: none;
+        }
+    }
+
+    #home .info-list ul {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 28px;
+    }
+
+    #home .info-list a {
+        overflow-wrap: anywhere;
+    }
+
+    .home-intro {
+        margin-bottom: 18px;
+    }
+
+    .home-intro h6 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .home-intro h1 {
+        margin: 0;
+        color: #18191d;
+        font-size: clamp(36px, 4vw, 52px);
+        font-weight: 700;
+        line-height: 1.15;
+    }
+
+    .dark .home-intro h1 {
+        color: #fff;
+    }
+
     /* ===== Experience Timeline ===== */
     .experience-wrap {
         position: relative;
@@ -674,22 +878,15 @@
                     </a>
                 </li>
                 <li>
-                    <a class="nav-link" data-scroll-nav="1" href="#about">
-                        <span>ABOUT</span>
-                        <i class="far fa-address-card"></i>
+                    <a class="nav-link" data-scroll-nav="1" href="#publication">
+                        <span>PUBLICATION</span>
+                        <i class="fas fa-briefcase"></i>
                     </a>
                 </li>
                 <li>
                     <a class="nav-link" data-scroll-nav="2" href="#resume">
-                        <span>RESUME</span>
+                        <span>EXPERIENCE</span>
                         <i class="far fa-file"></i>
-                    </a>
-                </li>
-                <li>
-                    <a class="nav-link" data-scroll-nav="3" href="#publication">
-                        <span>BLOG</span>
-                        <!-- <i class="fas fa-blog"></i> -->
-                        <i class="fas fa-briefcase"></i>
                     </a>
                 </li>
             </ul>
@@ -709,123 +906,79 @@
     <!-- End Header -->
     <!-- Main -->
     <main class="wrapper main-left">
-        <!-- Section -->
-        <section data-scroll-index="0" id="home" class="home-banner">
-
-            <div class="container">
-                <div class="grid grid-cols-12 min-h-screen items-center">
-                    <div class="col-span-12 lg:col-span-8">
-                        <div class="type-box">
-                            <h6>👋 Hello, my name is</h6>
-                            <h1 class="font-alt">Hongxi Li</h1>
-                            <p class="desc">working as an algorithm engineer at Bytedance, specializing in visual understanding and generation. I received my Master's degree in the Media Computing and Intelligent Systems Laboratory (MCISLab) at the School of Computer Science, Beijing Institute of Technology.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="hb-me" style="background-image: url(assets/img/home-banner.jpg);"></div>
-        </section>
-        <!-- End Section -->
-
         <!-- Home -->
-        <section data-scroll-index="1" id="about" class="section bg-gray">
+        <section data-scroll-index="0" id="home" class="section bg-gray">
             <div class="container">
                 <div class="grid grid-cols-12 gap-7 items-center justify-center">
                     <div class="col-span-12 lg:col-span-4">
                         <div class="about-me">
                             <div class="img">
                                 <div class="img-in">
-                                    <img src="assets/img/about-me.jpg" title="" alt="">
+                                    <img src="assets/img/about-me.jpg" title="" alt="Hongxi Li">
                                 </div>
                                 <div class="social-icons flex justify-center">
-                                    <a href="https://github.com/Hongxiii/"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="25" alt="GitHub"></a>
-                                    <a href="https://huggingface.co/ToughStone"><img src="https://huggingface.co/front/assets/huggingface_logo.svg" width="24" alt="Hugging Face"></a>
-                                    <a href="https://blog.csdn.net/lhx0525"><img src="https://g.csdnimg.cn/static/logo/favicon32.ico" width="20" alt="CSDN"></a>
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
-                                    <a href="#"><i class="fab fa-facebook"></i></a>
+                                    <a href="https://github.com/Hongxiii/" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                                    <a href="https://huggingface.co/ToughStone" aria-label="Hugging Face" title="Hugging Face"><img src="https://huggingface.co/front/assets/huggingface_logo.svg" width="24" alt=""></a>
+                                    <a href="https://blog.csdn.net/lhx0525" aria-label="CSDN" title="CSDN"><img src="https://g.csdnimg.cn/static/logo/favicon32.ico" width="20" alt=""></a>
+                                    <a class="facebook-link" href="https://www.facebook.com/" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
                                 </div>
-                            </div>
-                            <div class="info">
-                                <p>Computer Vision Engineer</p>
-                                <h3>Hongxi Li</h3>
                             </div>
                         </div>
                     </div>
                     <div class="col-span-12 lg:col-span-8">
                         <div class="about-info">
-                            <div class="title">
-                                <h3>Biography</h3>
+                            <div class="home-intro">
+                                <h6>👋 Hello, my name is</h6>
+                                <h1 class="font-alt">Hongxi Li</h1>
                             </div>
                             <div class="about-text">
-                                <p>Hello, I am Hongxi Li, working as an algorithm engineer at Bytedance, specializing in visual understanding and generation.</p>
+                                <p>I work as an algorithm engineer at Bytedance, specializing in visual understanding and generation.</p>
                                 <p>I received my Master's degree in the Media Computing and Intelligent Systems Laboratory (MCISLab) at the School of Computer Science, Beijing Institute of Technology, under the supervision of <a href="https://wuxinxiao.github.io/"><u>Prof. Xinxiao Wu</u></a>.</p>
                             </div>
-                            <div class="info-list">
-                                <div class="grid sm:gap-7 grid-cols-12">
-                                    <div class="col-span-12 sm:col-span-6">
-                                        <ul>
-                                            <li>
-                                                <label>Name: </label>
-                                                <span>Hongxi Li</span>
-                                            </li>
-                                            <li>
-                                                <label>Major: </label>
-                                                <span>Computer Science</span>
-                                            </li>
-                                            <li>
-                                                <label>Address: </label>
-                                                <span>Beijing, China</span>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-span-12 sm:col-span-6">
-                                        <ul>
-                                            <li>
-                                                <label>QQ: </label>
-                                                <span>1452006165</span>
-                                            </li>
-                                            <li>
-                                                <label>Email: </label>
-                                                <span>lihongxibit@163.com</span>
-                                            </li>
-                                        </ul>
-                                    </div>
+                            <div class="home-focus">
+                                <h2>What I do?</h2>
+                                <div class="focus-grid">
+                                    <article class="focus-card">
+                                        <i class="focus-icon bi bi-eye" aria-hidden="true"></i>
+                                        <div>
+                                            <h3>Computer Vision</h3>
+                                            <p>Image understanding and video summarization.</p>
+                                        </div>
+                                    </article>
+                                    <article class="focus-card">
+                                        <i class="focus-icon bi bi-lightbulb" aria-hidden="true"></i>
+                                        <div>
+                                            <h3>Multimodal Reasoning</h3>
+                                            <p>Reasoning across visual and language contexts.</p>
+                                        </div>
+                                    </article>
+                                    <article class="focus-card">
+                                        <i class="focus-icon bi bi-cpu" aria-hidden="true"></i>
+                                        <div>
+                                            <h3>Vision-language Models</h3>
+                                            <p>Model training and task-specific fine-tuning.</p>
+                                        </div>
+                                    </article>
+                                    <article class="focus-card">
+                                        <i class="focus-icon bi bi-palette" aria-hidden="true"></i>
+                                        <div>
+                                            <h3>Image Editing</h3>
+                                            <p>Guided image editing and visual generation.</p>
+                                        </div>
+                                    </article>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- separated -->
-                <div class="separated"></div>
-                <!-- End separated -->
-                <div class="title">
-                    <h3>What I do?</h3>
-                </div>
-                <div class="grid grid-cols-12 gap-7">
-                    <div class="col-span-12 lg:col-span-4">
-                        <div class="feature-box-01">
-                            <i class="icon theme-bg bi-phone"></i>
-                            <div class="feature-content">
-                                <h5>Computer Vision</h5>
-                                <p>Visual tasks such as image description, video summarization, and open domain object detection.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-span-12 lg:col-span-4">
-                        <div class="feature-box-01">
-                            <i class="icon theme-bg bi-laptop"></i>
-                            <div class="feature-content">
-                                <h5>Multi-modal Reasoning</h5>
-                                <p>Counter-intuitive, context-violating, humorous, creative, or magic image / video understanding.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-span-12 lg:col-span-4">
-                        <div class="feature-box-01">
-                            <i class="icon theme-bg bi-triangle"></i>
-                            <div class="feature-content">
-                                <h5>Vision-language Model</h5>
-                                <p>Data preparation, pre training, and fine-tuning of the model on different downstream tasks.</p>
+                            <div class="info-list">
+                                <ul>
+                                    <li>
+                                        <label>Email: </label>
+                                        <a href="mailto:lihongxibit@163.com">lihongxibit@163.com</a>
+                                    </li>
+                                    <li>
+                                        <label>Address: </label>
+                                        <span>Beijing, China</span>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -834,8 +987,119 @@
         </section>
         <!-- End Home -->
 
+        <!-- Publication -->
+        <section data-scroll-index="1" id="publication" class="section">
+            <div class="container">
+                <div class="title">
+                    <h3>Publication</h3>
+                </div>
+
+                <div class="publication-carousel" aria-roledescription="carousel" aria-label="Publication carousel">
+                    <div class="publication-track">
+                        <!-- Page 1: publications 1-2 -->
+                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                            <div class="publication-slide-grid">
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://hongxiii.github.io/mstedit/">
+                                            <img src="assets/img/pub-6.png" title="" alt="Self-Prompting Diffusion Transformer publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">01/AUG/2026 - ICML 2026</div>
+                                        <h6><a class="px_modal" href="https://hongxiii.github.io/mstedit/">Self-Prompting Diffusion Transformer for Open-Vocabulary Scene Text Editing via In-Context Learning</a></h6>
+                                    </div>
+                                </div>
+
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://www.sciencedirect.com/science/article/abs/pii/S003132032600988X">
+                                            <img src="assets/img/pub-5.png" title="" alt="Context-violating images publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">18/MAY/2026 - Pattern Recognition 2026</div>
+                                        <h6><a class="px_modal" href="https://www.sciencedirect.com/science/article/abs/pii/S003132032600988X">Challenging and Enhancing the Capacity of VLMs in Context-violating Images</a></h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Page 2: publications 3-4 -->
+                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                            <div class="publication-slide-grid">
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://ieeexplore.ieee.org/document/11113316">
+                                            <img src="assets/img/pub-4.png" title="" alt="Video summarization survey publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">01/AUG/2025 - TCSVT 2025</div>
+                                        <h6><a class="px_modal" href="https://ieeexplore.ieee.org/document/11113316">A Comprehensive Survey on Video Summarization: Challenges and Advances</a></h6>
+                                    </div>
+                                </div>
+
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://ojs.aaai.org/index.php/AAAI/article/view/32727">
+                                            <img src="assets/img/pub-1.jpg" title="" alt="Diffusion video summarization publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">12/DEC/2024 - AAAI 2025</div>
+                                        <h6><a class="px_modal" href="https://ojs.aaai.org/index.php/AAAI/article/view/32727">Video Summarization using Denoising Diffusion Probabilistic Model</a></h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Page 3: publications 5-6 -->
+                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                            <div class="publication-slide-grid">
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://arxiv.org/abs/2412.08158">
+                                            <img src="assets/img/pub-2.jpg" title="" alt="Vision-language tasks survey publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">03/MAY/2025 - TMM 2025</div>
+                                        <h6><a class="px_modal" href="https://arxiv.org/abs/2412.08158">How Vision-Language Tasks Benefit from Large Pre-trained Models: A Survey</a></h6>
+                                    </div>
+                                </div>
+
+                                <div class="blog-grid">
+                                    <div class="blog-img">
+                                        <a class="px_modal" href="https://ieeexplore.ieee.org/document/11085609">
+                                            <img src="assets/img/pub-3.png" title="" alt="Zero-shot counter-intuitive image reasoning publication cover">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="meta">13/MAY/2025 - CVIDL 2025</div>
+                                        <h6><a class="px_modal" href="https://ieeexplore.ieee.org/document/11085609">Unifying VLMs and Knowledge Graph for Zero-shot Counter-intuitive Image Reasoning</a></h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-controls" aria-label="Publication carousel controls">
+                        <button class="publication-arrow publication-prev" type="button" aria-label="Previous publication page">
+                            <i class="bi bi-arrow-left"></i>
+                        </button>
+                        <div class="publication-dots" aria-label="Choose publication page"></div>
+                        <button class="publication-arrow publication-next" type="button" aria-label="Next publication page">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Publication -->
+
         <!-- Resume -->
-        <section data-scroll-index="2" id="resume" class="section">
+        <section data-scroll-index="2" id="resume" class="section bg-gray">
             <div class="container">
                 <div class="experience-wrap">
                     <div class="title">
@@ -948,117 +1212,6 @@
             </div>
         </section>
         <!-- Resume End -->
-
-        <!-- Publication -->
-        <section data-scroll-index="3" id="publication" class="section bg-gray">
-            <div class="container">
-                <div class="title">
-                    <h3>Publication</h3>
-                </div>
-
-                <div class="publication-carousel" aria-roledescription="carousel" aria-label="Publication carousel">
-                    <div class="publication-track">
-                        <!-- Page 1: publications 1-2 -->
-                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
-                            <div class="publication-slide-grid">
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://hongxiii.github.io/mstedit/">
-                                            <img src="assets/img/pub-6.png" title="" alt="Self-Prompting Diffusion Transformer publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">01/AUG/2026 - ICML 2026</div>
-                                        <h6><a class="px_modal" href="https://hongxiii.github.io/mstedit/">Self-Prompting Diffusion Transformer for Open-Vocabulary Scene Text Editing via In-Context Learning</a></h6>
-                                    </div>
-                                </div>
-
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://www.sciencedirect.com/science/article/abs/pii/S003132032600988X">
-                                            <img src="assets/img/pub-5.png" title="" alt="Context-violating images publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">18/MAY/2026 - Pattern Recognition 2026</div>
-                                        <h6><a class="px_modal" href="https://www.sciencedirect.com/science/article/abs/pii/S003132032600988X">Challenging and Enhancing the Capacity of VLMs in Context-violating Images</a></h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Page 2: publications 3-4 -->
-                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-                            <div class="publication-slide-grid">
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://ieeexplore.ieee.org/document/11113316">
-                                            <img src="assets/img/pub-4.png" title="" alt="Video summarization survey publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">01/AUG/2025 - TCSVT 2025</div>
-                                        <h6><a class="px_modal" href="https://ieeexplore.ieee.org/document/11113316">A Comprehensive Survey on Video Summarization: Challenges and Advances</a></h6>
-                                    </div>
-                                </div>
-
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://ojs.aaai.org/index.php/AAAI/article/view/32727">
-                                            <img src="assets/img/pub-1.jpg" title="" alt="Diffusion video summarization publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">12/DEC/2024 - AAAI 2025</div>
-                                        <h6><a class="px_modal" href="https://ojs.aaai.org/index.php/AAAI/article/view/32727">Video Summarization using Denoising Diffusion Probabilistic Model</a></h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Page 3: publications 5-6 -->
-                        <div class="publication-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-                            <div class="publication-slide-grid">
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://arxiv.org/abs/2412.08158">
-                                            <img src="assets/img/pub-2.jpg" title="" alt="Vision-language tasks survey publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">03/MAY/2025 - TMM 2025</div>
-                                        <h6><a class="px_modal" href="https://arxiv.org/abs/2412.08158">How Vision-Language Tasks Benefit from Large Pre-trained Models: A Survey</a></h6>
-                                    </div>
-                                </div>
-
-                                <div class="blog-grid">
-                                    <div class="blog-img">
-                                        <a class="px_modal" href="https://ieeexplore.ieee.org/document/11085609">
-                                            <img src="assets/img/pub-3.png" title="" alt="Zero-shot counter-intuitive image reasoning publication cover">
-                                        </a>
-                                    </div>
-                                    <div class="blog-info">
-                                        <div class="meta">13/MAY/2025 - CVIDL 2025</div>
-                                        <h6><a class="px_modal" href="https://ieeexplore.ieee.org/document/11085609">Unifying VLMs and Knowledge Graph for Zero-shot Counter-intuitive Image Reasoning</a></h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="publication-controls" aria-label="Publication carousel controls">
-                        <button class="publication-arrow publication-prev" type="button" aria-label="Previous publication page">
-                            <i class="bi bi-arrow-left"></i>
-                        </button>
-                        <div class="publication-dots" aria-label="Choose publication page"></div>
-                        <button class="publication-arrow publication-next" type="button" aria-label="Next publication page">
-                            <i class="bi bi-arrow-right"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- End Blog -->
 
         <!-- All Snigle blog -->
         <!-- Snigle 1 -->
